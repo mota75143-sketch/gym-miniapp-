@@ -1,0 +1,33 @@
+{
+  "name": "gym-miniapp",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "latest",
+    "@twa-dev/sdk": "latest",
+    "@types/three": "^0.180.0",
+    "@zxing/library": "^0.21.3",
+    "lucide-react": "latest",
+    "react": "^19",
+    "react-dom": "^19",
+    "three": "^0.180.0",
+    "zod": "^4"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4",
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@vitejs/plugin-react": "^5",
+    "playwright-core": "latest",
+    "prettier": "^3",
+    "tailwindcss": "^4",
+    "typescript": "^5.9",
+    "vite": "^7"
+  }
+}
